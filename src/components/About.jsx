@@ -78,6 +78,8 @@ const About = () => {
                         <div className='text-pink text-4xl mb-4'>
                           <data.icon />
                         </div>
+                        <h3 className='text-xl font-semibold mb-3'>{data.title}</h3>
+                        <p className='text-gray-400'>{data.description}</p>
                       </div>
 
                     ))
